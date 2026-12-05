@@ -1,4 +1,6 @@
-# Open Workshops Makerspace
+![Open Workshops Banner](https://github.com/OpenWorkshops/.github/blob/main/images/banner.png)
+
+## Open Workshops Makerspace
 
 **The mission of Open Workshops is to bring science, technology, engineering, and the arts to everyone by offering
 community-oriented crafting space and educational events which are open, accessible, and affordable to all.**
